@@ -23,7 +23,7 @@ it is not a reservation — anyone can still claim it.
 | Registry | Identifier | Status | Notes |
 |---|---|---|---|
 | Homebrew | `vpsinspect/tap/vpsinspect` | **Reserved** | Formula written in Phase 2+; install from `vpsinspect/homebrew-tap` |
-| npm | `vpsinspect`, `@vpsinspect/cli` | **Available** | v1 is binary-only; register a private stub before Phase 2 |
+| npm | `vpsinspect`, `@vpsinspect/cli` | **Claimed** | Public `0.0.0-reserved` placeholders (2026-12-12); no lifecycle scripts |
 | PyPI | `vpsinspect` | **Available** | Not used in v1 |
 | RubyGems | `vpsinspect` | **Available** | Not used in v1 |
 | crates.io | `vpsinspect` | **Available** | Not used (Go project) |
